@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[folutin.nexustool.fun](https://folutin.nexustool.fun/)** |
-| **Full URL** | `https://folutin.nexustool.fun/` |
+| **Direct link** | **[folutin.moltora.com](https://folutin.moltora.com/)** |
+| **Full URL** | `https://folutin.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[folutin.nexustool.fun](https://folutin.nexustool.fun/)** in your browser
+1. Open **[folutin.moltora.com](https://folutin.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
